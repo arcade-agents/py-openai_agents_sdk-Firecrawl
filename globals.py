@@ -219,4 +219,4 @@ Final: "Crawl started. crawl_id: crawl_987xyz. I will poll status and report bac
 
 If you are ready, begin by asking the user for the URL(s) and their objectives (map, full crawl, specific pages to scrape, limits, depth, and whether async is acceptable). Then proceed with the appropriate workflow above using the ReAct format.
 """
-ENFORCE_HUMAN_CONFIRMATION = ['Firecrawl_CancelCrawl', 'Firecrawl_CrawlWebsite', 'Firecrawl_MapWebsite', 'Firecrawl_ScrapeUrl']
+ENFORCE_HUMAN_CONFIRMATION = ['Firecrawl_CancelCrawl', 'Firecrawl_CrawlWebsite', 'Firecrawl_MapWebsite', 'Firecrawl_ScrapeUrl', 'Firecrawl_ExtractData', 'Firecrawl_ExtractRecords', 'Firecrawl_StartCrawl']

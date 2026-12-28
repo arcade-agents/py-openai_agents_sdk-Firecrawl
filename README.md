@@ -218,6 +218,9 @@ The following tools require human confirmation before execution:
 - `Firecrawl_CrawlWebsite`
 - `Firecrawl_MapWebsite`
 - `Firecrawl_ScrapeUrl`
+- `Firecrawl_ExtractData`
+- `Firecrawl_ExtractRecords`
+- `Firecrawl_StartCrawl`
 
 
 ## Getting Started
